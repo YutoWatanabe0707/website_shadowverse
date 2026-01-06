@@ -1,0 +1,18 @@
+<head>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<div class="button-container align-left">
+    <a href="page1.html" class="image-bg-button">次の問題へ進む</a>
+</div>
+
+<script>
+    // このページを開いた瞬間に「ここが最新のセーブポイント」として記録
+    localStorage.setItem('sv_progress', window.location.pathname.split("/").pop());
+
+    // ボタンを押した時に「次のページ」を記録する関数
+    function saveProgress(nextPage) {
+        localStorage.setItem('sv_progress', nextPage);
+    }
+</script>
+
